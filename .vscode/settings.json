@@ -6,7 +6,7 @@
   "editor.formatOnSave": true,
   "editor.formatOnPaste": true,
   "editor.defaultFormatter": "vscode.html-language-features",
-  "editor.minimap.enabled": false,
+  "editor.minimap.enabled": true,
   "editor.linkedEditing": true,
  
   "editor.quickSuggestions": {
@@ -16,7 +16,7 @@
   },
   "editor.parameterHints.enabled": false,
   "editor.suggestOnTriggerCharacters": false,
-  "editor.hover.enabled": false,
+  "editor.hover.enabled": "off",
   "editor.inlineSuggest.enabled": false,
   
   // Git settings for beginners - simplify source control
